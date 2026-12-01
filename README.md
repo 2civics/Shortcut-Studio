@@ -3,6 +3,7 @@
 [![PowerShell Gallery](https://img.shields.io/powershellgallery/v/Shortcut-Studio?label=PowerShell%20Gallery&logo=powershell)](https://www.powershellgallery.com/packages/Shortcut-Studio/)
 [![PowerShell 5.1 & 7.x](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-blue?logo=powershell)](https://github.com/2civics/Shortcut-Studio)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2011-0078D4?logo=windows)](https://github.com/2civics/Shortcut-Studio)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A lightweight, zero-dependency **Windows 11 Fluent Desktop Shortcut Creator** built in PowerShell and WPF. Shortcut Studio makes it fast and effortless to create Desktop shortcuts for **Microsoft Store (UWP/MSIX) apps**, **Win32 executables**, **scripts**, **folders**, and **web URLs**—with real icon extraction, a visual `.dll`/`.exe` icon grid browser, live Auto/Dark/Light theming, and host-matched UAC elevation.
 
@@ -184,3 +185,9 @@ Example:
 - **PowerShell Gallery:** https://www.powershellgallery.com/packages/Shortcut-Studio/
 - **GitHub Repository:** https://github.com/2civics/Shortcut-Studio
 - **Recommended Script Shortcut Tool:** https://github.com/2civics/PowerShell-Desktop-Shortcut-Creator
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Danny Wareham (`waresoft` / `2civics`).
